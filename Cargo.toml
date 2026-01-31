@@ -1,0 +1,16 @@
+[package]
+name = "specter"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+libc = "0.2"
+ratatui = "0.26"
+crossterm = "0.27"
+
+sysinfo = "0.30"
+
+tokio = { version = "1.35", features = ["full"] }
+
+clap = { version = "4.4", features = ["derive"] }
+color-eyre = "0.6"
